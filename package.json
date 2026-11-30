@@ -7,7 +7,7 @@
     "npm": ">=11.10.0"
   },
   "dependencies": {
-    "@devcontainers/cli": "^0.90.0",
+    "@devcontainers/cli": "^0.91.0",
     "ajv": "^8.20.0",
     "dockerode": "^5.0.1",
     "handlebars": "^4.7.10"
